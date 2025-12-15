@@ -1,0 +1,40 @@
+body {
+  background: #1a1a1a;
+  font-family: Courier, monospace;
+  margin: 0;
+  padding: 20px;
+}
+
+.window {
+  max-width: 420px;
+  margin: 0 auto;
+  background: #000000;
+  border: 2px solid #ffb6c1;
+}
+
+.title-bar {
+  background: #000000;
+  color: #ffb6c1;
+  padding: 6px 8px;
+  font-size: 14px;
+  border-bottom: 1px solid #ffb6c1;
+}
+
+.menu-bar {
+  background: #111111;
+  color: #ffb6c1;
+  padding: 4px 8px;
+  font-size: 13px;
+  border-bottom: 1px solid #ffb6c1;
+}
+
+.content {
+  padding: 12px;
+  font-size: 13px;
+  color: #ffb6c1;
+}
+
+a {
+  color: #ffb6c1;
+  text-decoration: underline;
+}
